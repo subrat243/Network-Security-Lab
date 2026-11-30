@@ -1,9 +1,13 @@
-# pfSense Segmented Cybersecurity Lab
+# Network Security Lab
 
-This repository documents an isolated VirtualBox lab hosted on Kali Linux. pfSense
-routes and filters traffic between five internal training networks. This README is
-the quick overview and documentation index; detailed procedures live in the guides
-linked below.
+This repository documents a production-grade, segmented Network Security Lab hosted in
+VirtualBox on a physical Kali Linux system. Built around a 7-interface pfSense firewall,
+it qualifies as an enterprise-grade network security and cyber defense lab providing
+strict perimeter defense, stateful packet filtering, zero-trust inter-VLAN micro-segmentation,
+active detection engineering (SIEM), and isolated malware containment.
+
+This README provides the overview and documentation index; detailed technical runbooks
+and architectural rationales live in the guides linked below.
 
 > **Isolation first:** Keep vulnerable targets and malware-analysis guests on their
 > assigned VirtualBox internal networks. Do not bridge them to a physical network
@@ -12,7 +16,7 @@ linked below.
 
 ## Architecture at a Glance
 
-![Home lab network architecture](assets/home_lab_network_architecture.png)
+![Network Security Lab architecture](assets/home_lab_network_architecture.png)
 
 Kali is the physical host, not a lab VM. VirtualBox runs pfSense and the guest
 systems. Five `intnet-*` networks provide the lab segments; a separate host-only
