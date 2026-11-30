@@ -1,10 +1,10 @@
-A production-grade, segmented VirtualBox-based home lab built on a physical Kali Linux host, providing a realistic environment for penetration testing, Active Directory security, SOC/detection engineering, and malware analysis — all strictly isolated behind a 7-interface pfSense enterprise firewall.
+A production-grade, segmented VirtualBox-based Network Security Lab built on a physical Kali Linux host, providing a realistic environment for penetration testing, Active Directory security, SOC/detection engineering, and malware analysis — all strictly isolated behind a 7-interface pfSense enterprise firewall.
 
 ---
 
 ## Table of Contents
 
-- [Home Cybersecurity Lab — Enterprise Firewall \& Network Segmentation Build Documentation](#home-cybersecurity-lab--enterprise-firewall--network-segmentation-build-documentation)
+- [Network Security Lab — Enterprise Firewall \& Network Segmentation Build Documentation](#network-security-lab--enterprise-firewall--network-segmentation-build-documentation)
   - [Table of Contents](#table-of-contents)
   - [1. Architecture Overview](#1-architecture-overview)
     - [1.1 Lab Architecture Diagram](#11-lab-architecture-diagram)
@@ -69,7 +69,7 @@ A production-grade, segmented VirtualBox-based home lab built on a physical Kali
 
 ### 1.1 Lab Architecture Diagram
 
-![Home lab network architecture](assets/home_lab_network_architecture.png)
+![Network Security Lab architecture](assets/home_lab_network_architecture.png)
 
 
 **Key Architectural Concept:**
